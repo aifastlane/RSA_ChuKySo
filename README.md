@@ -1,3 +1,5 @@
+# adventure
+
 Smart Image View for Android
 ==============================
 
@@ -18,4 +20,4 @@ Documentation, Features and Examples
 ------------------------------------
 Full details and documentation can be found on the project page here:
 
-<http://loopj.com/android-smart-image-view/>
+<http://loopj.com/adventure/>
