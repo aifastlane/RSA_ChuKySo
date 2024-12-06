@@ -1,4 +1,4 @@
-# adventure
+# ticktock
 
 Smart Image View for Android
 ==============================
