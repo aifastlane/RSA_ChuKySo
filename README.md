@@ -1,4 +1,4 @@
-# ticktock
+# Checkmate
 
 Smart Image View for Android
 ==============================
