@@ -1,4 +1,4 @@
-# Checkmate
+# AsManagement
 
 Smart Image View for Android
 ==============================
