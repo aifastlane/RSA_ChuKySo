@@ -1,4 +1,4 @@
-# AsManagement
+# LaLaLaScoet
 
 Smart Image View for Android
 ==============================
